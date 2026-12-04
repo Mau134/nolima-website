@@ -26,7 +26,7 @@ npm run build    # production build into dist/
 
 ## Hosting (Cloudflare Workers)
 
-- Build command: `npm run build`
+- Build command: *(empty is fine)*: `npm install` runs `postinstall`, which builds `dist/`
 - Deploy command (production, `main`): `npx wrangler deploy`
 - Deploy command (non-production branches): `npx wrangler versions upload`
 
