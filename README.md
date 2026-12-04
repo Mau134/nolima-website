@@ -9,12 +9,14 @@ A plain static site (HTML + CSS), with no build step.
 - `images/`: product screenshots
 - `favicon.svg`: the logo / browser tab icon
 
-## Hosting (Cloudflare Pages)
+## Hosting (Cloudflare Workers)
 
-Connected to Cloudflare Pages with these settings:
+Deployed as a Cloudflare Worker serving static files (see `wrangler.jsonc`):
 
-- Framework preset: **None**
 - Build command: *(empty)*
-- Build output directory: `/`
+- Deploy command: `npx wrangler deploy`
+- Root directory: `/`
+
+`.assetsignore` keeps repo-only files (README, config) off the live site.
 
 Every push to `main` updates the live site.

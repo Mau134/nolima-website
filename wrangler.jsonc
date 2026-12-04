@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers settings: serves this folder as a static website.
+  "name": "nolima-website",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./"
+  }
+}
