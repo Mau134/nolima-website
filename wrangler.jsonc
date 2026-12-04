@@ -1,8 +1,11 @@
 {
-  // Cloudflare Workers settings: serves this folder as a static website.
+  // Cloudflare Workers settings: serves the built React site (the dist folder).
+  // Build command in Cloudflare: npm run build
   "name": "nolima-website",
   "compatibility_date": "2026-06-01",
   "assets": {
-    "directory": "./"
+    "directory": "./dist",
+    // Lets links like /products/pos load the app directly.
+    "not_found_handling": "single-page-application"
   }
 }
