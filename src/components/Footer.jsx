@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { Mail, MapPin } from 'lucide-react';
-import { products, CONTACT_EMAIL } from '../data/products.js';
+import { Mail, MapPin, Phone } from 'lucide-react';
+import { products, CONTACT_EMAIL, CONTACT_PHONE } from '../data/products.js';
 import Logo from './Logo.jsx';
 
 export default function Footer() {
@@ -35,12 +35,14 @@ export default function Footer() {
           <h2 className="footer-title">Get in touch</h2>
           <ul className="footer-contact">
             <li><Mail size={16} aria-hidden="true" /><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
+            <li><Phone size={16} aria-hidden="true" /><a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`}>{CONTACT_PHONE}</a></li>
             <li><MapPin size={16} aria-hidden="true" />Malawi</li>
           </ul>
         </div>
       </div>
       <div className="wrap footer-bottom">
         <p>© {new Date().getFullYear()} Nolima Tech Consultants. All rights reserved.</p>
+        <p><Link to="/privacy">Privacy and cookies</Link></p>
       </div>
     </footer>
   );

@@ -8,6 +8,7 @@
 } from 'lucide-react';
 
 export const CONTACT_EMAIL = 'info.nolimatechconsulting@gmail.com';
+export const CONTACT_PHONE = '+265 990 252 341';
 
 /*
  * Every product the site shows. Edit the text here and every page updates.

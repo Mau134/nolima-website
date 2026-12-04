@@ -7,6 +7,8 @@ import Products from './pages/Products.jsx';
 import Product from './pages/Product.jsx';
 import Contact from './pages/Contact.jsx';
 import NotFound from './pages/NotFound.jsx';
+import Privacy from './pages/Privacy.jsx';
+import CookieNotice from './components/CookieNotice.jsx';
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -32,10 +34,12 @@ export default function App() {
           <Route path="/products" element={<Products />} />
           <Route path="/products/:slug" element={<Product />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy" element={<Privacy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <Footer />
+      <CookieNotice />
     </>
   );
 }

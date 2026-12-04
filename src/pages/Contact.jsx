@@ -1,7 +1,7 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Mail, MapPin, Clock, Send } from 'lucide-react';
-import { products, CONTACT_EMAIL } from '../data/products.js';
+import { Mail, MapPin, Clock, Send, Phone } from 'lucide-react';
+import { products, CONTACT_EMAIL, CONTACT_PHONE } from '../data/products.js';
 import useTitle from '../useTitle.js';
 
 const LIMITS = { name: 80, org: 120, phone: 30, message: 2000 };
@@ -95,6 +95,10 @@ export default function Contact() {
             <div className="contact-item">
               <span className="feature-icon"><Mail size={22} aria-hidden="true" /></span>
               <div><h2>Email</h2><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></div>
+            </div>
+            <div className="contact-item">
+              <span className="feature-icon"><Phone size={22} aria-hidden="true" /></span>
+              <div><h2>Phone</h2><a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`}>{CONTACT_PHONE}</a></div>
             </div>
             <div className="contact-item">
               <span className="feature-icon"><MapPin size={22} aria-hidden="true" /></span>

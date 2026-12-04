@@ -51,14 +51,19 @@ export default function Home() {
               <Link to="/products" className="btn btn-lg btn-ghost-light">Explore products</Link>
             </div>
           </div>
-          <div className="hero-visual" aria-label="Nolima products">
-            {products.map(({ slug, short, icon: Icon, accent }, i) => (
-              <Link key={slug} to={`/products/${slug}`} className={`hero-tile accent-${accent} tile-${i + 1}`}>
-                <span className="product-icon"><Icon size={26} aria-hidden="true" /></span>
-                <span className="hero-tile-name">{short}</span>
-                <ArrowRight size={16} className="hero-tile-arrow" aria-hidden="true" />
-              </Link>
-            ))}
+          <div className="hero-visual">
+            <figure className="hero-photo">
+              <img src="/images/Hero.jpeg" alt="Software developers working together at their computers" width="547" height="365" fetchPriority="high" />
+            </figure>
+            <nav className="hero-tiles" aria-label="Nolima products">
+              {products.map(({ slug, short, icon: Icon, accent }) => (
+                <Link key={slug} to={`/products/${slug}`} className={`hero-tile accent-${accent}`}>
+                  <span className="product-icon"><Icon size={22} aria-hidden="true" /></span>
+                  <span className="hero-tile-name">{short}</span>
+                  <ArrowRight size={16} className="hero-tile-arrow" aria-hidden="true" />
+                </Link>
+              ))}
+            </nav>
           </div>
         </div>
         <div className="wrap">
