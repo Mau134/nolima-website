@@ -104,8 +104,8 @@ p { margin: 0 0 1em; }
 .hero-visual { position: relative; }
 .hero-photo { margin: 0; border-radius: 22px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(0,0,0,.7); border: 1px solid rgba(255,255,255,.15); aspect-ratio: 547 / 365; }
 .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
-.hero-tiles { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin: -2.6rem 1.2rem 0; }
-.hero-tile { position: relative; display: flex; align-items: center; gap: .75rem; padding: .8rem 2.2rem .8rem .8rem; border-radius: 14px; text-decoration: none; color: var(--navy); background: rgba(255,255,255,.96); box-shadow: 0 14px 30px -14px rgba(0,0,0,.55); transition: transform .2s, box-shadow .2s; }
+.hero-tiles { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: -2.6rem 1.2rem 0; }
+.hero-tile { position: relative; min-width: 0; display: flex; align-items: center; gap: .75rem; padding: .8rem 2.2rem .8rem .8rem; border-radius: 14px; text-decoration: none; color: var(--navy); background: rgba(255,255,255,.96); box-shadow: 0 14px 30px -14px rgba(0,0,0,.55); transition: transform .2s, box-shadow .2s; }
 .hero-tile:hover { transform: translateY(-3px); box-shadow: 0 20px 36px -14px rgba(0,0,0,.6); }
 .hero-tile .product-icon { width: 40px; height: 40px; border-radius: 11px; margin: 0; }
 .hero-tile-name { font-family: var(--display); font-weight: 600; font-size: 1rem; line-height: 1.2; }
@@ -268,7 +268,9 @@ p { margin: 0 0 1em; }
   .steps { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 960px) {
-  .hero-grid, .showcase, .product-hero-grid, .contact-grid { grid-template-columns: 1fr; }
+  /* minmax(0, 1fr) lets the column shrink to the screen width; plain 1fr can't
+     shrink below its widest content and pushes the page off the right edge. */
+  .hero-grid, .showcase, .product-hero-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-grid { gap: 2.5rem; }
   .feature-grid.three, .plans, .other-products { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
@@ -292,6 +294,10 @@ p { margin: 0 0 1em; }
 @media (max-width: 700px) {
   .product-grid, .shots, .field-row { grid-template-columns: 1fr; }
   .feature-grid.four, .steps { grid-template-columns: 1fr; }
+  /* Centre the hero text and buttons on phones */
+  .hero-copy { text-align: center; }
+  .hero .lead { margin-inline: auto; }
+  .hero-cta { justify-content: center; }
   .hero-tiles { margin: -1.6rem .5rem 0; gap: .5rem; }
   .hero-tile { padding: .6rem 1.6rem .6rem .6rem; gap: .55rem; }
   .hero-tile .product-icon { width: 34px; height: 34px; border-radius: 9px; }
