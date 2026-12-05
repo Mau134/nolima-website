@@ -46,7 +46,7 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow eyebrow-light">Nolima Tech Consultants</p>
             <h1>Software that runs your organisation, <span className="hl">simply and securely.</span></h1>
-            <p className="lead">School management, accounting, point of sale and SACCO systems, built in Malawi for the way Malawian organisations really work.</p>
+            <p className="lead">Secure, cloud-based systems for school management, accounting, point of sale and SACCOs, designed around the way organisations really work, wherever they are.</p>
             <div className="hero-cta">
               <Link to="/contact" className="btn btn-lg">Book a free demo <ArrowRight size={18} aria-hidden="true" /></Link>
               <Link to="/products" className="btn btn-lg btn-ghost-light">Explore products</Link>
