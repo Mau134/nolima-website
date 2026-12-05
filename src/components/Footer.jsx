@@ -29,6 +29,7 @@ export default function Footer() {
             <li><Link to="/#services">Services</Link></li>
             <li><Link to="/#why">Why Nolima</Link></li>
             <li><Link to="/#security">Security</Link></li>
+            <li><Link to="/#faq">FAQ</Link></li>
             <li><Link to="/contact">Contact</Link></li>
           </ul>
         </div>

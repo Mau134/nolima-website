@@ -263,6 +263,25 @@ p { margin: 0 0 1em; }
 .cookie-actions { grid-column: 1 / -1; display: flex; justify-content: flex-end; gap: .6rem; margin-top: .7rem; }
 .cookie-close { position: absolute; top: .7rem; right: .7rem; color: var(--muted); }
 
+/* ---------- FAQ ---------- */
+.faq-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr); gap: 3rem; align-items: start; }
+.faq-intro { position: sticky; top: 100px; }   /* stays in view while you scroll the questions (desktop) */
+.faq-intro .btn { margin-top: .5rem; }
+.faq-list { display: grid; gap: .8rem; }
+.faq-item { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm); transition: border-color .2s, box-shadow .2s; }
+.faq-item[open] { border-color: var(--green); box-shadow: var(--shadow); }   /* highlight the open question */
+.faq-item summary {
+  list-style: none;                 /* hide the browser's default ▶ triangle... */
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: 1.15rem 1.3rem;
+  cursor: pointer;
+  font-family: var(--display); font-weight: 600; font-size: 1.08rem; color: var(--navy);
+}
+.faq-item summary::-webkit-details-marker { display: none; }   /* ...also in Safari */
+.faq-chevron { flex: none; color: var(--green); transition: transform .25s; }
+.faq-item[open] .faq-chevron { transform: rotate(180deg); }    /* arrow flips when open */
+.faq-item p { margin: 0; padding: 0 1.3rem 1.3rem; color: var(--muted); line-height: 1.7; }
+
 /* ---------- Floating WhatsApp button ---------- */
 .wa-float {
   position: fixed;                 /* stays in the same spot while the page scrolls */
@@ -337,7 +356,9 @@ p { margin: 0 0 1em; }
      shrink below its widest content and pushes the page off the right edge. */
   .hero-grid, .showcase, .product-hero-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-grid { gap: 2.5rem; }
-  .feature-grid.three, .plans, .other-products { grid-template-columns: 1fr; }
+  .feature-grid.three, .plans, .other-products { grid-template-columns: minmax(0, 1fr); }
+  .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .faq-intro { position: static; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .security { grid-template-columns: 1fr; }
   .security-badge { width: 96px; height: 96px; border-radius: 26px; }
