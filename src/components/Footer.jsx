@@ -13,7 +13,7 @@ export default function Footer() {
             <Logo size={32} />
             <span>Nolima <em>Tech Consultants</em></span>
           </Link>
-          <p className="footer-blurb">Secure, practical software built in Malawi, for Malawi.</p>
+          <p className="footer-blurb">Secure, practical software for growing organisations. Proudly built in Malawi.</p>
         </div>
         <div>
           <h2 className="footer-title">Products</h2>
@@ -29,6 +29,7 @@ export default function Footer() {
             <li><Link to="/#services">Services</Link></li>
             <li><Link to="/#why">Why Nolima</Link></li>
             <li><Link to="/#security">Security</Link></li>
+            <li><Link to="/#faq">FAQ</Link></li>
             <li><Link to="/contact">Contact</Link></li>
           </ul>
         </div>
