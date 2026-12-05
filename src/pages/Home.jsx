@@ -1,4 +1,4 @@
-﻿import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import {
   ArrowRight, MapPin, Coins, Headset, ShieldCheck, CodeXml, Globe, Lightbulb, GraduationCap as Training,
   Presentation, Settings2, Users, Rocket, Smartphone, Cloud, TrendingUp,
@@ -6,6 +6,7 @@ import {
 import { products, securityPoints } from '../data/products.js';
 import ProductCard from '../components/ProductCard.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import Testimonials from '../components/Testimonials.jsx';
 import useTitle from '../useTitle.js';
 
 const trust = [
@@ -150,6 +151,9 @@ export default function Home() {
           </ol>
         </div>
       </section>
+
+      <Testimonials />
+
 
       <section id="security" className="section">
         <div className="wrap security">
