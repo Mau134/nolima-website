@@ -45,7 +45,7 @@ export default function Contact() {
 
   return (
     <>
-      <section className="page-hero">
+      <section className="page-hero contact-hero">
         <div className="wrap">
           <p className="eyebrow eyebrow-light">Contact</p>
           <h1>Book a free demo or ask us anything</h1>

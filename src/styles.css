@@ -213,6 +213,29 @@ p { margin: 0 0 1em; }
 .btn-whatsapp { background: #25D366; color: #073B25; }
 .btn-whatsapp:hover { background: #1EBE5A; box-shadow: 0 8px 20px -10px rgba(0,0,0,.5); }
 
+/* ---------- Contact hero background photo ---------- */
+.contact-hero {
+  /* EDIT THESE to change how strongly the photo shows (0 = invisible, 1 = full strength) */
+  --contact-bg-opacity: 0.55;        /* desktop and tablet */
+  --contact-bg-opacity-mobile: 0.3;  /* phones, where the text sits on top of the photo */
+
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;                /* keeps the photo layer (z-index: -1) inside this section */
+}
+.contact-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 auto;                 /* top, right, bottom fixed; left auto, so it sits on the right */
+  width: 60%;
+  z-index: -1;                       /* behind the text */
+  background: url('/images/contact-bg.webp') center 18% / cover no-repeat;  /* 18% keeps her face in view */
+  opacity: var(--contact-bg-opacity);
+  /* Fade the photo's left edge into the navy so it blends in instead of having a hard edge */
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%);
+          mask-image: linear-gradient(to right, transparent 0%, #000 55%);
+}
+
 /* ---------- Contact ---------- */
 .contact-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3rem; align-items: start; }
 .contact-form { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.4rem, 3vw, 2.2rem); box-shadow: var(--shadow); display: grid; gap: 1.1rem; }
@@ -316,6 +339,13 @@ p { margin: 0 0 1em; }
   .cta-actions { width: 100%; }
   .cta-actions .btn:first-child, .cta-actions .btn:last-child { grid-column: 1 / -1; }
   .cta-actions .btn { white-space: nowrap; }
+  /* Phones: photo fills the whole section, fainter, so the text stays readable */
+  .contact-hero::before {
+    width: 100%;
+    opacity: var(--contact-bg-opacity-mobile);
+    -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 40%, transparent 100%);
+  }
   .contact-form .btn { justify-self: stretch; }
   .footer-grid { grid-template-columns: 1fr; }
   .brand em { display: none; }
