@@ -263,6 +263,30 @@ p { margin: 0 0 1em; }
 .cookie-actions { grid-column: 1 / -1; display: flex; justify-content: flex-end; gap: .6rem; margin-top: .7rem; }
 .cookie-close { position: absolute; top: .7rem; right: .7rem; color: var(--muted); }
 
+/* ---------- FAQ background photo ---------- */
+.faq-section {
+  /* EDIT THESE to change how strongly the photo shows (0 = invisible, 1 = full strength) */
+  --faq-bg-opacity: 0.35;          /* desktop and tablet */
+  --faq-bg-opacity-mobile: 0.2;    /* phones, where the text sits on top of the photo */
+
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;              /* keeps the photo layer (z-index: -1) inside this section */
+}
+.faq-section::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;               /* top, bottom and LEFT fixed: sits behind the heading column */
+  width: 40%;                      /* just the heading column, so the "?" isn't hidden behind the questions */
+  z-index: -1;
+  background: url('/images/faq-bg.jpg') 100% 55% / cover no-repeat;  /* right-aligned: the "?" is on the photo's right side */
+  opacity: var(--faq-bg-opacity);
+  mix-blend-mode: multiply;        /* darkens into the tinted background instead of sitting on top of it */
+  /* Fade the right edge away so the photo melts into the section behind the questions */
+  -webkit-mask-image: linear-gradient(to right, #000 75%, transparent 100%);
+          mask-image: linear-gradient(to right, #000 75%, transparent 100%);
+}
+
 /* ---------- FAQ ---------- */
 .faq-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr); gap: 3rem; align-items: start; }
 .faq-intro { position: sticky; top: 100px; }   /* stays in view while you scroll the questions (desktop) */
@@ -359,6 +383,16 @@ p { margin: 0 0 1em; }
   .feature-grid.three, .plans, .other-products { grid-template-columns: minmax(0, 1fr); }
   .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .faq-intro { position: static; }
+  /* Phones/tablets: photo spans the top of the section and fades out downwards */
+  .faq-section::before {
+    width: 100%;
+    height: 520px;
+    inset: 0 0 auto 0;
+    background-position: 75% 35%;
+    opacity: var(--faq-bg-opacity-mobile);
+    -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 30%, transparent 100%);
+  }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .security { grid-template-columns: 1fr; }
   .security-badge { width: 96px; height: 96px; border-radius: 26px; }

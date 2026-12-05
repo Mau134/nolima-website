@@ -32,7 +32,7 @@ export default function Faq() {
   useFaqStructuredData();
 
   return (
-    <section id="faq" className="section section-tint">
+    <section id="faq" className="section section-tint faq-section">
       <div className="wrap faq-layout">
         <div className="faq-intro">
           <p className="eyebrow">FAQ</p>
