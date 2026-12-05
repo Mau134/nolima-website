@@ -9,6 +9,7 @@ import Contact from './pages/Contact.jsx';
 import NotFound from './pages/NotFound.jsx';
 import Privacy from './pages/Privacy.jsx';
 import CookieNotice from './components/CookieNotice.jsx';
+import WhatsAppFloat from './components/WhatsAppFloat.jsx';
 
 function ScrollManager() {
   const { pathname, hash } = useLocation();
@@ -39,6 +40,7 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
+      <WhatsAppFloat />
       <CookieNotice />
     </>
   );
