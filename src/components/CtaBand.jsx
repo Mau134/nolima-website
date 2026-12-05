@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
-import { CalendarCheck, Mail, Phone, MessageCircle } from 'lucide-react';
+import { CalendarCheck, Mail, Phone } from 'lucide-react';
 import { CONTACT_EMAIL, PHONE_LINK, WHATSAPP_LINK } from '../data/products.js';
+import WhatsAppIcon from './WhatsAppIcon.jsx';
 
 export default function CtaBand({ title = "Let's talk about what you need", text = 'Book a free demonstration, or tell us about a project. We reply quickly.', product }) {
   const to = product ? `/contact?product=${encodeURIComponent(product)}` : '/contact';
@@ -17,7 +18,7 @@ export default function CtaBand({ title = "Let's talk about what you need", text
           <a href={PHONE_LINK} className="btn btn-outline-light"><Phone size={18} aria-hidden="true" />Call us</a>
           {/* rel="noopener noreferrer": the new tab can't control this page or see where it came from */}
           <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">
-            <MessageCircle size={18} aria-hidden="true" />WhatsApp us
+            <WhatsAppIcon size={18} />WhatsApp us
           </a>
         </div>
       </div>
