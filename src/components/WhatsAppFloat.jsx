@@ -1,5 +1,5 @@
-import { MessageCircle } from 'lucide-react';
 import { WHATSAPP_LINK } from '../data/products.js';
+import WhatsAppIcon from './WhatsAppIcon.jsx';
 
 // Round WhatsApp button fixed to the bottom-right corner of every page.
 export default function WhatsAppFloat() {
@@ -11,7 +11,7 @@ export default function WhatsAppFloat() {
       className="wa-float"
       aria-label="Chat with us on WhatsApp"
     >
-      <MessageCircle size={28} aria-hidden="true" />
+      <WhatsAppIcon size={28} />
       <span className="wa-float-label">Chat with us</span>
     </a>
   );
