@@ -9,6 +9,10 @@
 
 export const CONTACT_EMAIL = 'info.nolimatechconsulting@gmail.com';
 export const CONTACT_PHONE = '+265 990 252 341';
+// Derived from CONTACT_PHONE: change the number above and these follow.
+const PHONE_DIGITS = CONTACT_PHONE.replace(/\D/g, ''); // "265990252341"
+export const PHONE_LINK = `tel:+${PHONE_DIGITS}`;
+export const WHATSAPP_LINK = `https://wa.me/${PHONE_DIGITS}?text=${encodeURIComponent('Hello Nolima, I would like to know more about your products.')}`;
 
 /*
  * Every product the site shows. Edit the text here and every page updates.
