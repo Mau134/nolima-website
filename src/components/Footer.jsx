@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { Mail, MapPin, Phone } from 'lucide-react';
-import { products, CONTACT_EMAIL, CONTACT_PHONE } from '../data/products.js';
+import { Mail, MapPin, Phone, MessageCircle } from 'lucide-react';
+import { products, CONTACT_EMAIL, CONTACT_PHONE, PHONE_LINK, WHATSAPP_LINK } from '../data/products.js';
 import Logo from './Logo.jsx';
 
 export default function Footer() {
@@ -35,7 +35,8 @@ export default function Footer() {
           <h2 className="footer-title">Get in touch</h2>
           <ul className="footer-contact">
             <li><Mail size={16} aria-hidden="true" /><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
-            <li><Phone size={16} aria-hidden="true" /><a href={`tel:${CONTACT_PHONE.replace(/\s/g, '')}`}>{CONTACT_PHONE}</a></li>
+            <li><Phone size={16} aria-hidden="true" /><a href={PHONE_LINK}>{CONTACT_PHONE}</a></li>
+            <li><MessageCircle size={16} aria-hidden="true" /><a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">WhatsApp us</a></li>
             <li><MapPin size={16} aria-hidden="true" />Malawi</li>
           </ul>
         </div>

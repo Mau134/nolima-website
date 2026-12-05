@@ -209,7 +209,9 @@ p { margin: 0 0 1em; }
 .cta-inner { display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; }
 .cta-band h2 { color: #fff; margin-bottom: .3rem; }
 .cta-band p { margin: 0; color: #D3EBDF; font-size: 1.1rem; }
-.cta-actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+.cta-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; width: min(100%, 460px); }
+.btn-whatsapp { background: #25D366; color: #073B25; }
+.btn-whatsapp:hover { background: #1EBE5A; box-shadow: 0 8px 20px -10px rgba(0,0,0,.5); }
 
 /* ---------- Contact ---------- */
 .contact-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3rem; align-items: start; }
@@ -309,7 +311,11 @@ p { margin: 0 0 1em; }
   .product-card { padding: 1.6rem; }
   .phone-row { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 1.6rem; }
   .phone-shot { width: 220px; }
-  .hero-cta .btn, .cta-actions .btn { flex: 1 1 100%; }
+  .hero-cta .btn { flex: 1 1 100%; }
+  /* Phones: "Book a free demo" and "WhatsApp us" full width, Email + Call side by side */
+  .cta-actions { width: 100%; }
+  .cta-actions .btn:first-child, .cta-actions .btn:last-child { grid-column: 1 / -1; }
+  .cta-actions .btn { white-space: nowrap; }
   .contact-form .btn { justify-self: stretch; }
   .footer-grid { grid-template-columns: 1fr; }
   .brand em { display: none; }
