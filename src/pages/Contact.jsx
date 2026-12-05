@@ -102,7 +102,7 @@ export default function Contact() {
             </div>
             <div className="contact-item">
               <span className="feature-icon"><MapPin size={22} aria-hidden="true" /></span>
-              <div><h2>Where we work</h2><p>Across Malawi, on site and online.</p></div>
+              <div><h2>Where we work</h2><p>Based in Malawi, working with clients on site and online.</p></div>
             </div>
             <div className="contact-item">
               <span className="feature-icon"><Clock size={22} aria-hidden="true" /></span>

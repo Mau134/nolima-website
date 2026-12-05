@@ -27,11 +27,11 @@ export const products = [
     accent: 'green',
     tagline: 'Fees, results and parent communication in one simple, secure system.',
     summary:
-      'Built for schools in Malawi. Staff use it in a web browser; students and parents use it on their phones. Nothing to install and nothing to maintain at the school.',
+      'Built for schools of every size. Staff use it in a web browser; students and parents use it on their phones. Nothing to install and nothing to maintain at the school.',
     audience: 'Primary and secondary schools, colleges and training institutions.',
     highlights: ['Fees ledger and receipts', 'Results and broadsheets', 'Parent portal and SMS'],
     features: [
-      { icon: Receipt, title: 'Every kwacha accounted for', text: 'Bills, payments, discounts and bursaries in one ledger. Balances are always up to date and every payment gets a numbered receipt.' },
+      { icon: Receipt, title: 'Every payment accounted for', text: 'Bills, payments, discounts and bursaries in one ledger. Balances are always up to date and every payment gets a numbered receipt.' },
       { icon: Wallet, title: 'Getting paid, faster', text: 'Parents upload proof of bank payments on the portal. The bursar approves it and a receipt is issued, with no lost deposit slips.' },
       { icon: FileSpreadsheet, title: 'Results in days, not weeks', text: 'Teachers enter marks once. Averages, positions, broadsheets and trends are calculated for you.' },
       { icon: MessageSquareText, title: 'Parents in the loop', text: 'SMS fee reminders, school notices, email updates and a parent inbox answered by the right staff member.' },
@@ -65,7 +65,7 @@ export const products = [
     highlights: ['Invoices and quotations', 'Bank reconciliation', 'Financial statements'],
     features: [
       { icon: BookOpenCheck, title: 'Double-entry ledger', text: 'A proper chart of accounts and journals underneath, kept simple on top for everyday users.' },
-      { icon: FileText, title: 'Invoices and quotations', text: 'Professional quotations and invoices in kwacha, with customer statements and payment tracking.' },
+      { icon: FileText, title: 'Invoices and quotations', text: 'Professional quotations and invoices in your currency, with customer statements and payment tracking.' },
       { icon: Banknote, title: 'Expenses and bills', text: 'Record supplier bills and expenses, attach receipts and know what is due and when.' },
       { icon: Scale, title: 'Bank reconciliation', text: 'Match bank statement lines to your records and spot what is missing quickly.' },
       { icon: ChartPie, title: 'Reports that make sense', text: 'Profit and loss, balance sheet, trial balance, cash flow and tax summaries, ready when you need them.' },

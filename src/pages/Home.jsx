@@ -10,9 +10,9 @@ import Faq from '../components/Faq.jsx';
 import useTitle from '../useTitle.js';
 
 const trust = [
-  { icon: MapPin, label: 'Built in Malawi' },
-  { icon: Coins, label: 'Priced in kwacha' },
-  { icon: Headset, label: 'Local support team' },
+  { icon: Cloud, label: 'Cloud-based, nothing to install' },
+  { icon: Coins, label: 'Simple, transparent pricing' },
+  { icon: Headset, label: 'Responsive, personal support' },
   { icon: ShieldCheck, label: 'Secure by design' },
 ];
 
@@ -20,7 +20,7 @@ const services = [
   { icon: CodeXml, title: 'Custom software', text: 'Web systems built around your processes, replacing paper and scattered spreadsheets.' },
   { icon: Globe, title: 'Websites', text: 'Fast, secure, mobile-friendly websites that present your organisation clearly.' },
   { icon: Lightbulb, title: 'IT consulting', text: 'Advice on going digital, data protection and choosing tools that pay off.' },
-  { icon: Training, title: 'Training and support', text: 'Hands-on training for your staff and a local team you can call when you need help.' },
+  { icon: Training, title: 'Training and support', text: 'Hands-on training for your staff and a support team you can call when you need help.' },
 ];
 
 const why = [
@@ -33,7 +33,7 @@ const steps = [
   { icon: Presentation, title: 'Demonstration', text: 'We show you the system working with your organisation in mind.' },
   { icon: Settings2, title: 'Set up', text: 'We import your records and configure the system the way you work.' },
   { icon: Users, title: 'Train', text: 'Hands-on sessions for every member of staff who will use it.' },
-  { icon: Rocket, title: 'Go live with support', text: 'Close support from our local team, then a review together.' },
+  { icon: Rocket, title: 'Go live with support', text: 'Close support from our team, then a review together.' },
 ];
 
 export default function Home() {
@@ -125,8 +125,8 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head">
             <p className="eyebrow eyebrow-light">Why Nolima</p>
-            <h2>Built locally, supported locally</h2>
-            <p className="lead">We understand kwacha pricing, bank transfers, mobile money and unreliable connections, because we work with them every day.</p>
+            <h2>Built for the real world, supported by real people</h2>
+            <p className="lead">We design for the way organisations actually operate: local currencies, bank transfers, mobile money and connections that are not always perfect.</p>
           </div>
           <div className="feature-grid three">
             {why.map(({ icon: Icon, title, text }) => (

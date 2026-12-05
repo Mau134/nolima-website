@@ -11,7 +11,7 @@ export default function Products() {
         <div className="wrap">
           <p className="eyebrow eyebrow-light">Products</p>
           <h1>Systems for schools, businesses and SACCOs</h1>
-          <p className="lead">Each product is hosted for you, works on any device, and comes with setup, training and local support.</p>
+          <p className="lead">Each product is hosted for you, works on any device, and comes with setup, training and ongoing support.</p>
         </div>
       </section>
       <section className="section">

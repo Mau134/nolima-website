@@ -17,7 +17,7 @@ export const faqs = [
   },
   {
     q: 'How much does it cost?',
-    a: 'Prices are in Malawi Kwacha. The School Management System has one fixed fee per term for the whole school, with no per-student counting. For our other products, contact us for a quote based on the size of your organisation.',
+    a: 'Our pricing is simple and transparent. The School Management System has one fixed fee per term for the whole school, with no per-student counting. For our other products, contact us for a quote based on the size of your organisation.',
   },
   {
     q: 'Is our data safe?',
@@ -25,7 +25,7 @@ export const faqs = [
   },
   {
     q: 'Do you set up the system and train our staff?',
-    a: 'Yes. We set up the system, import your existing records and run hands-on training sessions for the staff who will use it. After you go live, our local team supports you closely.',
+    a: 'Yes. We set up the system, import your existing records and run hands-on training sessions for the staff who will use it. After you go live, our support team stays close by phone, email and WhatsApp.',
   },
   {
     q: 'How long does it take to get started?',
@@ -36,7 +36,7 @@ export const faqs = [
     a: 'Yes. We offer a free, no-obligation demonstration for your team, in person or online. Book one on our contact page, or reach us by phone, email or WhatsApp.',
   },
   {
-    q: 'Where in Malawi do you work?',
-    a: 'We work with organisations across Malawi, both on site and online.',
+    q: 'Where do you work?',
+    a: 'We are based in Malawi and work with organisations both on site and online, so distance is no barrier to getting started.',
   },
 ];
